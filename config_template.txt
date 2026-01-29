@@ -1,0 +1,9 @@
+# Copy this file to .env and fill in your details
+
+# Instagram Credentials
+INSTAGRAM_USERNAME=your_instagram_username
+INSTAGRAM_PASSWORD=your_instagram_password
+
+# Friend's Instagram Username (without @)
+FRIEND_USERNAME=your_friend_username
+
